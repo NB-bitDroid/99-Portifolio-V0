@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .gallery{
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            padding: 1em;
+            display: flex;
+            flex-direction: column;
+
+            img {
+                height: 200px;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            h3 {
+                margin-bottom: 0;
+            }
+        }
+
+        .width250 {
+            width: 250px;
+        }
+
+        .btn{
+            min-height: 4em;
+            display: inline-block;
+            border-radius: 10px;
+            padding: 1em;
+            cursor: pointer;
+            background-color: cornflowerblue;
+            color:rgb(21, 84, 201);
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: rgb(51, 51, 122);
+            color:rgb(165, 165, 230) ;
+
+        }
+
+        .btn:active {
+            transform: translate(1px, 1px);
+            box-shadow: 0 0 0 lightgray;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery container">  
+        <div class="card width250">
+            <img src="./images/lilguy.png" alt="lil guy">
+            <h3>Lil guy</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+            <button class="btn">Learn More!</button>
+        </div>
+        <div class="card width250">
+            <img src="./images/person.png" alt="person">
+            <h3>person</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+        </div>
+        <div class="card width250">
+            <img src="./images/lilguy.png" alt="lil guy">
+            <h3>Lil guy</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+        </div>
+        <div class="card width250">
+            <img src="./images/lilguy.png" alt="lil guy">
+            <h3>Lil guy</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+        </div>
+        <div class="card width250">
+            <img src="./images/lilguy.png" alt="lil guy">
+            <h3>Lil guy</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+        </div>
+        <div class="card width250">
+            <img src="./images/lilguy.png" alt="lil guy">
+            <h3>Lil guy</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+        </div>
+        <div class="card width250">
+            <img src="./images/lilguy.png" alt="lil guy">
+            <h3>Lil guy</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque aliquid aperiam facere porro, asperiores delectus soluta reiciendis alias consequatur incidunt illum, corrupti dolores accusamus, ipsam ab nulla. Accusamus, laboriosam a.</p>
+        </div>
+    </div>
+</body>
+</html>
